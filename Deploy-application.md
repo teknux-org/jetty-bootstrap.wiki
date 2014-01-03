@@ -50,7 +50,7 @@ Deploy Application located on File System :
 
 > jettyBootstrap.add(new File("/tmp/webapp"), "webapp/WEB-INF/web.xml");
 
-"webapp/WEB-INF/web.xml" is the default location of web.xml Descriptor. You can juste set descriptor parameter to null
+"webapp/WEB-INF/web.xml" is the default location of web.xml Descriptor. You can just set descriptor parameter to null
 
 > jettyBootstrap.add(new File("/tmp/webapp"), null);
 
@@ -78,6 +78,6 @@ or in a specific Context Path :
 
 > jettyBootstrap.addMyself("/myApp");
 
-You can addMyself to with static method on JettyBootstrap Class :
+You can addMyself with static method on JettyBootstrap Class too :
 
 > JettyBootstrap.startMyself()
