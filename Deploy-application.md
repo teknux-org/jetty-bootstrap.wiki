@@ -1,3 +1,6 @@
+You can deploy applications in many ways.
+For application deployment from resource, see [[Maven Packaging|Maven Packaging]] page for more informations on the integration of resources.
+
 ## Deploy War ##
 
 ### From FileSystem ###
