@@ -1,3 +1,29 @@
+## Usage
+
+You can configure Jetty Bootstrap by Java Poperties or by JettyConfiguration Class.
+
+By default, when configuration is not passed by argument of JettyBootstrapn Java Properties is used.
+
+**E.g.**
+
+* By Java Properties
+
+Simple use Jetty Bootstrap like this :
+
+> JettyBootstrap jettyBootstrap = new JettyBootstrap()
+
+and you can set property in command line :
+
+> java -DautoJoinOnStart=true -jar ...
+
+* By JettyConfiguration Class :
+
+> JettyConfiguration jettyConfiguration = new JettyConfiguration();
+
+> jettyConfiguration.setAutoJoinOnStart(true);
+
+> JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
+
 ## Properties
 
 | Property                        | Default             | Description                                     |
