@@ -16,7 +16,9 @@ You can use maven-shade-plugin :
 
 ```
 <build>
+  ...
   <plugins>
+    ...
     <plugin>
       <groupId>org.apache.maven.plugins</groupId>
       <artifactId>maven-shade-plugin</artifactId>
@@ -51,7 +53,9 @@ You can use maven-shade-plugin :
 	</execution>
       </executions>
     </plugin>
+    ...
   </plugins>
+  ...
 </build>
 ```
 
@@ -61,7 +65,9 @@ You can copy a war file on your application by using copy-maven-plugin :
 
 ```
 <build>
+  ...
   <plugins>
+    ...
     <plugin>
       <groupId>com.github.goldin</groupId>
       <artifactId>copy-maven-plugin</artifactId>
@@ -91,7 +97,9 @@ You can copy a war file on your application by using copy-maven-plugin :
 	</execution>
       </executions>
     </plugin>
+    ...
   </plugins>
+  ...
 </build>
 ```
 
