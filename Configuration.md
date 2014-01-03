@@ -135,6 +135,11 @@ Https Port
 
 Connectors
 
+**Values**
+
+* JettyConnector.HTTP : Connector on Property port
+* JettyConnector.HTTPS : SSL connector on Property sslPort
+
 **e.g.**
 
 > jettyConfiguration.setJettyConnectors(JettyConnector.HTTP);
@@ -152,6 +157,8 @@ Connectors
 ### redirectWebAppsOnHttpsConnector
 
 Redirect WebApps on HTTPS Connector
+
+To use this option, you need to set HTTP and HTTPS Connectors
 
 **e.g.**
 
@@ -185,6 +192,14 @@ If connector HTTPS is setted and this property is null, a new keystore is automa
 
 Runtime Temporary Directory
 
+**Values**
+
+* JettyBootstrap.TEMP_DIRECTORY_JARDIR : Temp Directory will be create near jar
+* JettyBootstrap.TEMP_DIRECTORY_SYSTEM : Temp Directory will be create in System Temp Directory
+* Free Value
+
+**e.g.**
+
 > jettyConfiguration.setTempDirectory("/tmp/myAppTemp");
 
 > jettyConfiguration.setTempDirectory(JettyBootstrap.TEMP_DIRECTORY_JARDIR)
@@ -192,8 +207,6 @@ Runtime Temporary Directory
 > jettyConfiguration.setTempDirectory(JettyBootstrap.TEMP_DIRECTORY_SYSTEMP)
 
 > System.setProperty("tempDirectory", "/tmp/myAppTemp");
-
-
 
 ### persistAppTempDirectories
 
