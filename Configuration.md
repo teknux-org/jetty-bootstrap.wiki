@@ -4,7 +4,7 @@ You can configure Jetty Bootstrap by Java Properties or by JettyConfiguration Cl
 
 By default, when configuration is not passed by argument to JettyBootstrap constructor, Java Properties are used.
 
-**E.g.**
+**e.g.**
 
 * By Java Properties
 
@@ -16,6 +16,10 @@ and you can set property in command line :
 
 > java -DautoJoinOnStart=true -jar ...
 
+or by code :
+
+> System.setProperty("autoJoinOnStart", "true");
+
 * By JettyConfiguration Class :
 
 > JettyConfiguration jettyConfiguration = new JettyConfiguration();
@@ -26,24 +30,24 @@ and you can set property in command line :
 
 ## Properties
 
-| Property                        | Default             | Description                                     |
-| ------------------------------- | ------------------- | ----------------------------------------------- |
-| autoJoinOnStart                 | true                | Blocks until the thread pool is stopped         |
-| maxThreads                      | 128                 | Set the maximum number of threads               |
-| stopAtShutdown                  | true                | Add Shutdown Hook to Runtime for stop server    |
-| stopTimeout                     | 5000                | Shutdown Timeout                                |
-| idleTimeout                     | 30000               | Idle Timeout                                    |
-| host                            | "0.0.0.0"           | Listen Port                                     |
-| port                            | 8080                | Http Port                                       |
-| sslPort                         | 8443                | Https Port                                      |
-| jettyConnectors                 | JettyConnector.HTTP | Connectors                                      |
-| redirectWebAppsOnHttpsConnector | false               | Redirect WebApps on HTTPS Connector             |
-| SSLKeyStorePassword             | null                | KeyStore Password for SSL                       |
-| SSLKeyStorePath                 | null                | KeyStore Path for SSL                           |
-| tempDirectory                   | null                | Runtime Temporary Directory                     |
-| persistAppTempDirectories       | false               | Don't delete Temporary WebApp Directories on Start |
-| cleanTempDir                    | false               | Delete Runtime Temporary Directory on Start     |
-| parentLoaderPriority            | true                | Sets the classloading model for all webapps     |
+| Property                        | Default                              | Description                    |
+| ------------------------------- | ------------------------------------ | ------------------------------ |
+| autoJoinOnStart                 | true                                 | Blocks until the thread pool is stopped                             |
+| maxThreads                      | 128                                  | Set the maximum number of threads                             |
+| stopAtShutdown                  | true                                 | Add Shutdown Hook to Runtime for stop server                     |
+| stopTimeout                     | 5000                                 | Shutdown Timeout                             |
+| idleTimeout                     | 30000                                | Idle Timeout                             |
+| host                            | "0.0.0.0"                            | Listen Host                                |
+| port                            | 8080                                 | Http Port                                |
+| sslPort                         | 8443                                 | Https Port                                |
+| jettyConnectors                 | JettyConnector.HTTP                  | Connectors                          |
+| redirectWebAppsOnHttpsConnector | false                                | Redirect WebApps on HTTPS Connector                           |
+| SSLKeyStorePassword             | null                                 | KeyStore Password for SSL                                 |
+| SSLKeyStorePath                 | Generated if necessary               | KeyStore Path for SSL                                 |
+| tempDirectory                   | JettyBootstrap.TEMP_DIRECTORY_JARDIR | Runtime Temporary Directory                           |
+| persistAppTempDirectories       | false               | Don't delete Temporary WebApp Directories on Start                               |
+| cleanTempDir                    | false               | Delete Runtime Temporary Directory on Start                               |
+| parentLoaderPriority            | true                | Sets the classloading model for all webapps                             |
 
 ## Details
 
@@ -51,62 +55,172 @@ and you can set property in command line :
 
 Blocks until the thread pool is stopped
 
+**e.g.**
+
+> jettyConfiguration.setAutoJoinOnStart(true);
+
+> System.setProperty("autoJoinOnStart", "true");
+
 ### maxThreads
 
 Set the maximum number of threads
+
+**e.g.**
+
+> jettyConfiguration.setMaxThreads(128)
+
+> System.setProperty("maxThreads", "128");
 
 ### stopAtShutdown
 
 Add Shutdown Hook to Runtime for stop server
 
+**e.g.**
+
+> jettyConfiguration.setStopAtShutdown(true)
+
+> System.setProperty("stopAtShutdown", "true");
+
 ### stopTimeout
 
 Shutdown Timeout
+
+**e.g.**
+
+> jettyConfiguration.setStopTimeout(5000)
+
+> System.setProperty("stopTimeout", "5000");
 
 ### idleTimeout
 
 Idle Timeout
 
+**e.g.**
+
+> jettyConfiguration.setIdleTimeout(30000)
+
+> System.setProperty("idleTimeout", "30000");
+
 ### host
 
-Listen Port
+Listen Host
+
+**e.g.**
+
+> jettyConfiguration.setHost("0.0.0.0")
+
+> System.setProperty("host", "0.0.0.0");
 
 ### port
 
 Http Port
 
+**e.g.**
+
+> jettyConfiguration.setPort(8080)
+
+> System.setProperty("port", "8080");
+
 ### sslPort
 
 Https Port
+
+**e.g.**
+
+> jettyConfiguration.setSslPort(8443)
+
+> System.setProperty("sslPort", "8443");
 
 ### jettyConnectors
 
 Connectors
 
+**e.g.**
+
+> jettyConfiguration.setJettyConnectors(JettyConnector.HTTP);
+
+> jettyConfiguration.setJettyConnectors(JettyConnector.HTTPS);
+
+> jettyConfiguration.setJettyConnectors(JettyConnector.HTTP, JettyConnector.HTTPS);
+
+> System.setProperty("connectors", "HTTP");
+
+> System.setProperty("connectors", "HTTPS");
+
+> System.setProperty("connectors", "HTTP,HTTPS");
+
 ### redirectWebAppsOnHttpsConnector
 
 Redirect WebApps on HTTPS Connector
+
+**e.g.**
+
+> jettyConfiguration.setRedirectWebAppsOnHttpsConnector(false);
+
+> System.setProperty("redirectWebAppsOnHttpsConnector", "false");
 
 ### SSLKeyStorePassword
 
 KeyStore Password for SSL
 
+**e.g.**
+
+> jettyConfiguration.setSSLKeystorePassword("myPassword");
+
+> System.setProperty("sslKeystorePassword", "myPassword");
+
 ### SSLKeyStorePath
 
 KeyStore Path for SSL
+
+If connector HTTPS is setted and this property is null, a new keystore is automatically generated
+
+**e.g.**
+
+> jettyConfiguration.setSSLKeystorePath("/tmp/myApp.keystore");
+
+> System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");
 
 ### tempDirectory
 
 Runtime Temporary Directory
 
+> jettyConfiguration.setTempDirectory("/tmp/myAppTemp");
+
+> jettyConfiguration.setTempDirectory(JettyBootstrap.TEMP_DIRECTORY_JARDIR)
+
+> jettyConfiguration.setTempDirectory(JettyBootstrap.TEMP_DIRECTORY_SYSTEMP)
+
+> System.setProperty("tempDirectory", "/tmp/myAppTemp");
+
+
+
 ### persistAppTempDirectories
 
 Don't delete Temporary WebApp Directories on Start
+
+**e.g.**
+
+> jettyConfiguration.setPersistAppTempDirectories(false);
+
+> System.setProperty("persistAppTempDirectories", "false");
 
 ### cleanTempDir
 
 Delete Runtime Temporary Directory on Start
 
+**e.g.**
+
+> jettyConfiguration.setCleanTempDir(false);
+
+> System.setProperty("cleanTempDir", "false");
+
 ### parentLoaderPriority
 
 Sets the classloading model for all webapps
+
+**e.g.**
+
+> jettyConfiguration.setParentLoaderPriority(true);
+
+> System.setProperty("parentLoaderPriority", "true");
