@@ -4,9 +4,13 @@
 
 Deploy a War located on File System :
 
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
+
 > jettyBootstrap.addWar(new File("/tmp/myApp.war"));
 
 or in a specific Context Path :
+
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
 
 > jettyBootstrap.addWar(new File("/tmp/myApp.war"), "/myApp");
 
@@ -14,9 +18,13 @@ or in a specific Context Path :
 
 Deploy a War located on Resource :
 
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
+
 > jettyBootstrap.addResourceWar("/myApp.war");
 
 or in a specific Context Path :
+
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
 
 > jettyBootstrap.addResourceWar("/myApp.war", "/myApp");
 
@@ -26,9 +34,13 @@ or in a specific Context Path :
 
 Deploy a Static Content located on File System :
 
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
+
 > jettyBootstrap.addStaticContent(new File("/tmp/webapp"));
 
 or in a specific Context Path :
+
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
 
 > jettyBootstrap.addStaticContent(new File("/tmp/webapp"), "/myApp");
 
@@ -36,9 +48,13 @@ or in a specific Context Path :
 
 Deploy a Static Content located on Resource :
 
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
+
 > jettyBootstrap.addResourceStaticContent("/webapp");
 
 or in a specific Context Path :
+
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
 
 > jettyBootstrap.addResourceStaticContent("/webapp", "/myApp");
 
@@ -48,11 +64,19 @@ or in a specific Context Path :
 
 Deploy Application located on File System :
 
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
+
 > jettyBootstrap.add(new File("/tmp/webapp"), "webapp/WEB-INF/web.xml");
+
+"webapp/WEB-INF/web.xml" is the default location of web.xml Descriptor. You can juste set descriptor parameter to null
+
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
 
 > jettyBootstrap.add(new File("/tmp/webapp"), null);
 
 or in a specific Context Path :
+
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
 
 > jettyBootstrap.add(new File("/tmp/webapp"), "webapp/WEB-INF/web.xml", "/myApp");
 
@@ -62,13 +86,13 @@ or in a specific Context Path :
 
 Deploy Application located on Resource :
 
-> jettyBootstrap.addResource("/webapp", "/webapp/WEB-INF/web.xml");
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
 
 > jettyBootstrap.addResource("/webapp", null);
 
 or in a specific Context Path :
 
-> jettyBootstrap.addResource("/webapp", "/webapp/WEB-INF/web.xml", "/myApp");
+> JettyBootstrap jettyBootstrap = new JettyBootstrap();
 
 > jettyBootstrap.addResource("/webapp", null, "/myApp");
 
