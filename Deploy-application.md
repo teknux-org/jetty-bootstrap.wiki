@@ -2,6 +2,8 @@
 
 ### From FileSystem ###
 
+Deploy a War located on File System :
+
 > jettyBootstrap.addWar(new File("/tmp/myApp.war"));
 
 or in a specific Context Path :
@@ -9,6 +11,8 @@ or in a specific Context Path :
 > jettyBootstrap.addWar(new File("/tmp/myApp.war"), "/myApp");
 
 ### From Resource ###
+
+Deploy a War located on Resource :
 
 > jettyBootstrap.addResourceWar("/myApp.war");
 
@@ -20,6 +24,8 @@ or in a specific Context Path :
 
 ### From FileSystem ###
 
+Deploy a Static Content located on File System :
+
 > jettyBootstrap.addStaticContent(new File("/tmp/webapp"));
 
 or in a specific Context Path :
@@ -27,6 +33,8 @@ or in a specific Context Path :
 > jettyBootstrap.addStaticContent(new File("/tmp/webapp"), "/myApp");
 
 ### From Resource ###
+
+Deploy a Static Content located on Resource :
 
 > jettyBootstrap.addResourceStaticContent("/webapp");
 
@@ -37,6 +45,8 @@ or in a specific Context Path :
 ## Deploy (Static Content + web.xml Descriptor) ##
 
 ### From FileSystem ###
+
+Deploy Application located on File System :
 
 > jettyBootstrap.add(new File("/tmp/webapp"), "webapp/WEB-INF/web.xml");
 
@@ -49,6 +59,8 @@ or in a specific Context Path :
 > jettyBootstrap.add(new File("/tmp/webapp"), null, "/myApp");
 
 ### From Resource ###
+
+Deploy Application located on Resource :
 
 > jettyBootstrap.addResource("/webapp", "/webapp/WEB-INF/web.xml");
 
