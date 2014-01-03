@@ -10,23 +10,23 @@ By default, when configuration is not passed by argument to JettyBootstrap const
 
 Simple use Jetty Bootstrap like this :
 
-> JettyBootstrap jettyBootstrap = new JettyBootstrap()
+`JettyBootstrap jettyBootstrap = new JettyBootstrap()`
 
 and you can set property in command line :
 
-> java -DautoJoinOnStart=true -jar ...
+`java -DautoJoinOnStart=true -jar ...`
 
 or by code :
 
-> System.setProperty("autoJoinOnStart", "true");
+`System.setProperty("autoJoinOnStart", "true");`
 
 * By JettyConfiguration Class :
 
-> JettyConfiguration jettyConfiguration = new JettyConfiguration();
-
-> jettyConfiguration.setAutoJoinOnStart(true);
-
-> JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
+```
+JettyConfiguration jettyConfiguration = new JettyConfiguration();`
+jettyConfiguration.setAutoJoinOnStart(true);
+JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
+```
 
 ## Properties
 
@@ -57,9 +57,9 @@ Blocks until the thread pool is stopped
 
 **e.g.**
 
-> jettyConfiguration.setAutoJoinOnStart(true);
+`jettyConfiguration.setAutoJoinOnStart(true);`
 
-> System.setProperty("autoJoinOnStart", "true");
+`System.setProperty("autoJoinOnStart", "true");`
 
 ### maxThreads
 
@@ -67,9 +67,9 @@ Set the maximum number of threads
 
 **e.g.**
 
-> jettyConfiguration.setMaxThreads(128)
+`jettyConfiguration.setMaxThreads(128);`
 
-> System.setProperty("maxThreads", "128");
+`System.setProperty("maxThreads", "128");`
 
 ### stopAtShutdown
 
@@ -77,9 +77,9 @@ Add Shutdown Hook to Runtime for stop server
 
 **e.g.**
 
-> jettyConfiguration.setStopAtShutdown(true)
+`jettyConfiguration.setStopAtShutdown(true);`
 
-> System.setProperty("stopAtShutdown", "true");
+`System.setProperty("stopAtShutdown", "true");`
 
 ### stopTimeout
 
@@ -87,9 +87,9 @@ Shutdown Timeout
 
 **e.g.**
 
-> jettyConfiguration.setStopTimeout(5000)
+`jettyConfiguration.setStopTimeout(5000);`
 
-> System.setProperty("stopTimeout", "5000");
+`System.setProperty("stopTimeout", "5000");`
 
 ### idleTimeout
 
@@ -97,9 +97,9 @@ Idle Timeout
 
 **e.g.**
 
-> jettyConfiguration.setIdleTimeout(30000)
+`jettyConfiguration.setIdleTimeout(30000);`
 
-> System.setProperty("idleTimeout", "30000");
+`System.setProperty("idleTimeout", "30000");`
 
 ### host
 
@@ -107,9 +107,9 @@ Listen Host
 
 **e.g.**
 
-> jettyConfiguration.setHost("0.0.0.0")
+`jettyConfiguration.setHost("0.0.0.0");`
 
-> System.setProperty("host", "0.0.0.0");
+`System.setProperty("host", "0.0.0.0");`
 
 ### port
 
@@ -117,9 +117,9 @@ Http Port
 
 **e.g.**
 
-> jettyConfiguration.setPort(8080)
+`jettyConfiguration.setPort(8080);`
 
-> System.setProperty("port", "8080");
+`System.setProperty("port", "8080");`
 
 ### sslPort
 
@@ -127,9 +127,9 @@ Https Port
 
 **e.g.**
 
-> jettyConfiguration.setSslPort(8443)
+`jettyConfiguration.setSslPort(8443);`
 
-> System.setProperty("sslPort", "8443");
+`System.setProperty("sslPort", "8443");`
 
 ### jettyConnectors
 
@@ -142,17 +142,17 @@ Connectors
 
 **e.g.**
 
-> jettyConfiguration.setJettyConnectors(JettyConnector.HTTP);
+`jettyConfiguration.setJettyConnectors(JettyConnector.HTTP);`
 
-> jettyConfiguration.setJettyConnectors(JettyConnector.HTTPS);
+`jettyConfiguration.setJettyConnectors(JettyConnector.HTTPS);`
 
-> jettyConfiguration.setJettyConnectors(JettyConnector.HTTP, JettyConnector.HTTPS);
+`jettyConfiguration.setJettyConnectors(JettyConnector.HTTP, JettyConnector.HTTPS);`
 
-> System.setProperty("connectors", "HTTP");
+`System.setProperty("connectors", "HTTP");`
 
-> System.setProperty("connectors", "HTTPS");
+`System.setProperty("connectors", "HTTPS");`
 
-> System.setProperty("connectors", "HTTP,HTTPS");
+`System.setProperty("connectors", "HTTP,HTTPS");`
 
 ### redirectWebAppsOnHttpsConnector
 
@@ -162,9 +162,9 @@ To use this option, you need to set HTTP and HTTPS Connectors
 
 **e.g.**
 
-> jettyConfiguration.setRedirectWebAppsOnHttpsConnector(false);
+`jettyConfiguration.setRedirectWebAppsOnHttpsConnector(false);`
 
-> System.setProperty("redirectWebAppsOnHttpsConnector", "false");
+`System.setProperty("redirectWebAppsOnHttpsConnector", "false");`
 
 ### SSLKeyStorePassword
 
@@ -172,9 +172,9 @@ KeyStore Password for SSL
 
 **e.g.**
 
-> jettyConfiguration.setSSLKeystorePassword("myPassword");
+`jettyConfiguration.setSSLKeystorePassword("myPassword");`
 
-> System.setProperty("sslKeystorePassword", "myPassword");
+`System.setProperty("sslKeystorePassword", "myPassword");`
 
 ### SSLKeyStorePath
 
@@ -184,9 +184,9 @@ If connector HTTPS is setted and this property is null, a new keystore is automa
 
 **e.g.**
 
-> jettyConfiguration.setSSLKeystorePath("/tmp/myApp.keystore");
+`jettyConfiguration.setSSLKeystorePath("/tmp/myApp.keystore");`
 
-> System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");
+`System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");`
 
 ### tempDirectory
 
@@ -200,13 +200,13 @@ Runtime Temporary Directory
 
 **e.g.**
 
-> jettyConfiguration.setTempDirectory("/tmp/myAppTemp");
+`jettyConfiguration.setTempDirectory("/tmp/myAppTemp");`
 
-> jettyConfiguration.setTempDirectory(JettyBootstrap.TEMP_DIRECTORY_JARDIR)
+`jettyConfiguration.setTempDirectory(JettyBootstrap.TEMP_DIRECTORY_JARDIR);`
 
-> jettyConfiguration.setTempDirectory(JettyBootstrap.TEMP_DIRECTORY_SYSTEMP)
+`jettyConfiguration.setTempDirectory(JettyBootstrap.TEMP_DIRECTORY_SYSTEMP);`
 
-> System.setProperty("tempDirectory", "/tmp/myAppTemp");
+`System.setProperty("tempDirectory", "/tmp/myAppTemp");`
 
 ### persistAppTempDirectories
 
@@ -214,9 +214,9 @@ Don't delete Temporary WebApp Directories on Start
 
 **e.g.**
 
-> jettyConfiguration.setPersistAppTempDirectories(false);
+`jettyConfiguration.setPersistAppTempDirectories(false);`
 
-> System.setProperty("persistAppTempDirectories", "false");
+`System.setProperty("persistAppTempDirectories", "false");`
 
 ### cleanTempDir
 
@@ -224,9 +224,9 @@ Delete Runtime Temporary Directory on Start
 
 **e.g.**
 
-> jettyConfiguration.setCleanTempDir(false);
+`jettyConfiguration.setCleanTempDir(false);`
 
-> System.setProperty("cleanTempDir", "false");
+`System.setProperty("cleanTempDir", "false");`
 
 ### parentLoaderPriority
 
@@ -234,6 +234,6 @@ Sets the classloading model for all webapps
 
 **e.g.**
 
-> jettyConfiguration.setParentLoaderPriority(true);
+`jettyConfiguration.setParentLoaderPriority(true);`
 
-> System.setProperty("parentLoaderPriority", "true");
+`System.setProperty("parentLoaderPriority", "true");`
