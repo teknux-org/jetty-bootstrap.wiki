@@ -34,7 +34,7 @@ or in a specific Context Path :
 
 > jettyBootstrap.addResourceStaticContent("/webapp", "/myApp");
 
-## Deploy (Static Content + Descriptor web.xml) ##
+## Deploy (Static Content + web.xml Descriptor) ##
 
 ### From FileSystem ###
 
@@ -50,12 +50,26 @@ or in a specific Context Path :
 
 ### From Resource ###
 
-> jettyBootstrap.addResource("/webapp", "webapp/WEB-INF/web.xml");
+> jettyBootstrap.addResource("/webapp", "/webapp/WEB-INF/web.xml");
 
 > jettyBootstrap.addResource("/webapp", null);
 
 or in a specific Context Path :
 
-> jettyBootstrap.addResource("/webapp", "webapp/WEB-INF/web.xml", "/myApp");
+> jettyBootstrap.addResource("/webapp", "/webapp/WEB-INF/web.xml", "/myApp");
 
 > jettyBootstrap.addResource("/webapp", null, "/myApp");
+
+## Deploy Myself ##
+
+Deploy automatically resource "/webapp" with web.xml Descriptor "/webapp/WEB-INF/web.xml"
+
+> jettyBootstrap.addMyself();
+
+or in a specific Context Path :
+
+> jettyBootstrap.addMyself("/myApp");
+
+You can addMyself to with static method on JettyBootstrap Class :
+
+> JettyBootstrap.startMyself()
