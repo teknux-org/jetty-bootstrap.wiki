@@ -1,8 +1,8 @@
 ## Usage
 
-You can configure Jetty Bootstrap by Java Poperties or by JettyConfiguration Class.
+You can configure Jetty Bootstrap by Java Properties or by JettyConfiguration Class.
 
-By default, when configuration is not passed by argument of JettyBootstrapn Java Properties is used.
+By default, when configuration is not passed by argument to JettyBootstrap constructor, Java Properties are used.
 
 **E.g.**
 
