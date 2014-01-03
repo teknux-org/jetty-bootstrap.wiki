@@ -23,7 +23,7 @@ or by code :
 * By JettyConfiguration Class :
 
 ```
-JettyConfiguration jettyConfiguration = new JettyConfiguration();`
+JettyConfiguration jettyConfiguration = new JettyConfiguration();
 jettyConfiguration.setAutoJoinOnStart(true);
 JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
 ```
