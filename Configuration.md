@@ -1,30 +1,34 @@
 ## Usage
 
-You can configure Jetty Bootstrap by Java Properties or by JettyConfiguration Class.
+You can configure Jetty Bootstrap using Java System Properties as well as through JettyConfiguration Class.
 
-By default, when configuration is not passed by argument to JettyBootstrap constructor, Java Properties are used.
+By default, when no instance of JettyConfiguration object is passed by argument to JettyBootstrap constructor, Java System Properties still applies.
 
 **e.g.**
 
-* By Java Properties
+* Java System Properties usage
 
-Simple use Jetty Bootstrap like this :
+Simply instantiate Jetty Bootstrap using the empty constructor as follow :
+```
+JettyBootstrap jettyBootstrap = new JettyBootstrap()
+```
 
-`JettyBootstrap jettyBootstrap = new JettyBootstrap()`
+Set a property on the command line as follow :
+```
+java -Dport=9999 -jar ...
+```
 
-and you can set property in command line :
+or by code from your application :
+```
+System.setProperty("port", "9999");
+```
 
-`java -DautoJoinOnStart=true -jar ...`
+* JettyConfiguration class usage :
 
-or by code :
-
-`System.setProperty("autoJoinOnStart", "true");`
-
-* By JettyConfiguration Class :
-
+First create a new instance of JettyConfiguration, set the required settings using appropriate setter(s) and pass the configuration object to the JettyBootstrap constructor.
 ```
 JettyConfiguration jettyConfiguration = new JettyConfiguration();
-jettyConfiguration.setAutoJoinOnStart(true);
+jettyConfiguration.setPort(9999);
 JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
 ```
 
