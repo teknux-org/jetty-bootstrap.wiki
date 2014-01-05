@@ -41,22 +41,22 @@ JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
 
 | Property                        | Default                              | Description                    |
 | ------------------------------- | ------------------------------------ | ------------------------------ |
-| autoJoinOnStart                 | true                                 | Blocks until the thread pool is stopped                             |
-| maxThreads                      | 128                                  | Set the maximum number of threads                             |
-| stopAtShutdown                  | true                                 | Add Shutdown Hook to Runtime for stop server                     |
-| stopTimeout                     | 5000                                 | Shutdown Timeout                             |
-| idleTimeout                     | 30000                                | Idle Timeout                             |
-| host                            | "0.0.0.0"                            | Listen Host                                |
-| port                            | 8080                                 | Http Port                                |
-| sslPort                         | 8443                                 | Https Port                                |
-| jettyConnectors                 | JettyConnector.HTTP                  | Connectors                          |
-| redirectWebAppsOnHttpsConnector | false                                | Redirect WebApps on HTTPS Connector                           |
-| SSLKeyStorePassword             | null                                 | KeyStore Password for SSL                                 |
-| SSLKeyStorePath                 | Generated if necessary               | KeyStore Path for SSL                                 |
-| tempDirectory                   | JettyBootstrap.TEMP_DIRECTORY_JARDIR | Runtime Temporary Directory                           |
-| persistAppTempDirectories       | false               | Don't delete Temporary WebApp Directories on Start                               |
-| cleanTempDir                    | false               | Delete Runtime Temporary Directory on Start                               |
-| parentLoaderPriority            | true                | Sets the classloading model for all webapps                             |
+| autoJoinOnStart                 | true                                 | Blocks until the thread pool is stopped |
+| maxThreads                      | 128                                  | Set the maximum number of threads Jetty is allowed to use |
+| stopAtShutdown                  | true                                 | Gracefully stops Jetty when the main application stops. This is done via a registered shutdown hook. (Support CTRL+C) |
+| stopTimeout                     | 5000                                 | Jetty Shutdown Timeout                             |
+| idleTimeout                     | 30000                                | Jetty Idle Timeout                             |
+| host                            | "0.0.0.0"                            | Host Jetty listens on                                |
+| port                            | 8080                                 | Jetty Http Port                                |
+| sslPort                         | 8443                                 | Jetty Https Port                                |
+| jettyConnectors                 | JettyConnector.HTTP                  | Jetty Connectors                          |
+| redirectWebAppsOnHttpsConnector | false                                | Redirect Web Applications on HTTPS Connector. When true, this will all requests made on HTTP to HTTPS.
+| SSLKeyStorePassword             | null                                 | KeyStore Password used for SSL                                 |
+| SSLKeyStorePath                 | Generated if necessary               | KeyStore file Path used for SSL                                 |
+| tempDirectory                   | JettyBootstrap.TEMP_DIRECTORY_JARDIR | Runtime Temporary Directory. Basically used to deploy applications (.temp directory at application root)
+| persistAppTempDirectories       | false               | When true, do not delete Temporary WebApp Directories at the application Startup
+| cleanTempDir                    | false               | Delete Runtime Temporary Directory at application Startup
+| parentLoaderPriority            | true                | Sets the Jetty classloading model for all webapps
 
 ## Details
 
