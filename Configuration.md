@@ -2,7 +2,7 @@
 
 You can configure Jetty Bootstrap using Java System Properties as well as through JettyConfiguration Class.
 
-By default, when no instance of JettyConfiguration object is passed by argument to JettyBootstrap constructor, Java System Properties still applies.
+By default, when no instance of IJettyConfiguration object is passed by argument to JettyBootstrap constructor, Java System Properties still applies.
 
 **e.g.**
 
