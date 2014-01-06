@@ -76,11 +76,11 @@ or in a specific Context Path :
 
 Deploy automatically resource "/webapp" with web.xml Descriptor "/webapp/WEB-INF/web.xml"
 
-`jettyBootstrap.addMyself();`
+`jettyBootstrap.addSelf();`
 
 or in a specific Context Path :
 
-`jettyBootstrap.addMyself("/myApp");`
+`jettyBootstrap.addSelf("/myApp");`
 
 You can addMyself with static method on JettyBootstrap Class too :
 
