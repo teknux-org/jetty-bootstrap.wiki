@@ -51,8 +51,8 @@ JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
 | sslPort                         | 8443                                 | Jetty Https Port                                |
 | jettyConnectors                 | JettyConnector.HTTP                  | Jetty Connectors                          |
 | redirectWebAppsOnHttpsConnector | false                                | Redirect Web Applications on HTTPS Connector. When true, this will all requests made on HTTP to HTTPS.
-| SSLKeyStorePassword             | null                                 | KeyStore Password used for SSL                                 |
-| SSLKeyStorePath                 | Generated if necessary               | KeyStore file Path used for SSL                                 |
+| sslKeyStorePassword             | null                                 | KeyStore Password used for SSL                                 |
+| sslKeyStorePath                 | Generated if necessary               | KeyStore file Path used for SSL                                 |
 | tempDirectory                   | JettyBootstrap.TEMP_DIRECTORY_JARDIR | Runtime Temporary Directory. Basically used to deploy applications (.temp directory at application root)
 | persistAppTempDirectories       | false               | When true, do not delete Temporary WebApp Directories at the application Startup
 | cleanTempDir                    | false               | Delete Runtime Temporary Directory at application Startup
@@ -175,17 +175,17 @@ To use this option, you need to set HTTP and HTTPS Connectors
 
 `System.setProperty("redirectWebAppsOnHttpsConnector", "false");`
 
-### SSLKeyStorePassword
+### sslKeyStorePassword
 
 KeyStore Password for SSL
 
 **e.g.**
 
-`jettyConfiguration.setSSLKeystorePassword("myPassword");`
+`jettyConfiguration.setSslKeystorePassword("myPassword");`
 
 `System.setProperty("sslKeystorePassword", "myPassword");`
 
-### SSLKeyStorePath
+### sslKeyStorePath
 
 KeyStore Path for SSL
 
@@ -193,7 +193,7 @@ If connector HTTPS is setted and this property is null, a new keystore is automa
 
 **e.g.**
 
-`jettyConfiguration.setSSLKeystorePath("/tmp/myApp.keystore");`
+`jettyConfiguration.setSslKeystorePath("/tmp/myApp.keystore");`
 
 `System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");`
 
