@@ -72,7 +72,7 @@ or in a specific Context Path :
 
 `jettyBootstrap.addResource("/webapp", null, "/myApp");`
 
-## Deploy Myself ##
+## Deploy Self ##
 
 Deploy automatically resource "/webapp" with web.xml Descriptor "/webapp/WEB-INF/web.xml"
 
