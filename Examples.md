@@ -3,7 +3,7 @@
 ```
 public class Main {
   public static void main(String[] args) throws JettyBootstrapException {
-    JettyBootstrap.startMyself();
+    JettyBootstrap.startSelf();
   }
 }
 ```
@@ -14,8 +14,8 @@ public class Main {
 public class Main {
   public static void main(String[] args) throws JettyBootstrapException {
     JettyBootstrap jettyBootstrap = new JettyBootstrap();
-    jettyBootstrap.addWar(new File("/tmp/myApp.war"));
-    jettyBootstrap.startJetty();
+    jettyBootstrap.addWar("/tmp/myApp.war");
+    jettyBootstrap.startServer();
   }
 }
 ```
@@ -25,7 +25,7 @@ public class Main {
 ```
 public class Main {
   public static void main(String[] args) throws JettyBootstrapException {
-    new JettyBootstrap().addResourceWar("/myApp.war").startJetty();
+    new JettyBootstrap().addResourceWar("/myApp.war").startServer();
   }
 }
 ```
@@ -41,8 +41,8 @@ public class Main {
 
     JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
     jettyBootstrap.addResourceStaticContent("/staticResource", "/staticContext");
-    jettyBootstrap.addWar(new File("/tmp/myWar.war"), "/myApp");
-    jettyBootstrap.startJetty();
+    jettyBootstrap.addWar("/tmp/myWar.war", "/myApp");
+    jettyBootstrap.startServer();
   }
 }
 ```
