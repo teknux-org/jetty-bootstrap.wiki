@@ -8,11 +8,11 @@ For application deployment from resource, see [[Maven Packaging|Maven Packaging]
 
 Deploy a War located on File System :
 
-`jettyBootstrap.addWar(new File("/tmp/myApp.war"));`
+`jettyBootstrap.addWar("/tmp/myApp.war");`
 
 or in a specific Context Path :
 
-`jettyBootstrap.addWar(new File("/tmp/myApp.war"), "/myApp");`
+`jettyBootstrap.addWar("/tmp/myApp.war", "/myApp");`
 
 ### From Resource ###
 
@@ -30,11 +30,11 @@ or in a specific Context Path :
 
 Deploy a Static Content located on File System :
 
-`jettyBootstrap.addStaticContent(new File("/tmp/webapp"));`
+`jettyBootstrap.addStaticContent("/tmp/webapp");`
 
 or in a specific Context Path :
 
-`jettyBootstrap.addStaticContent(new File("/tmp/webapp"), "/myApp");`
+`jettyBootstrap.addStaticContent("/tmp/webapp", "/myApp");`
 
 ### From Resource ###
 
@@ -52,15 +52,15 @@ or in a specific Context Path :
 
 Deploy Application located on File System :
 
-`jettyBootstrap.add(new File("/tmp/webapp"), "webapp/WEB-INF/web.xml");`
+`jettyBootstrap.add("/tmp/webapp", "webapp/WEB-INF/web.xml");`
 
 "webapp/WEB-INF/web.xml" is the default location of web.xml Descriptor. You can just set descriptor parameter to null
 
-`jettyBootstrap.add(new File("/tmp/webapp"), null);`
+`jettyBootstrap.add("/tmp/webapp", null);`
 
 or in a specific Context Path :
 
-`jettyBootstrap.add(new File("/tmp/webapp"), null, "/myApp");`
+`jettyBootstrap.add("/tmp/webapp", null, "/myApp");`
 
 ### From Resource ###
 
@@ -84,4 +84,4 @@ or in a specific Context Path :
 
 You can addMyself with static method on JettyBootstrap Class too :
 
-`JettyBootstrap.startMyself()`
+`JettyBootstrap.startSelf()`
