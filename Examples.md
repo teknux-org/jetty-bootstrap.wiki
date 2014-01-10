@@ -14,7 +14,7 @@ public class Main {
 public class Main {
   public static void main(String[] args) throws JettyBootstrapException {
     JettyBootstrap jettyBootstrap = new JettyBootstrap();
-    jettyBootstrap.addWar("/tmp/myApp.war");
+    jettyBootstrap.addWarApp("/tmp/myApp.war");
     jettyBootstrap.startServer();
   }
 }
@@ -25,7 +25,7 @@ public class Main {
 ```
 public class Main {
   public static void main(String[] args) throws JettyBootstrapException {
-    new JettyBootstrap().addResourceWar("/myApp.war").startServer();
+    new JettyBootstrap().addWarAppFromClasspath("/myApp.war").startServer();
   }
 }
 ```
@@ -40,8 +40,8 @@ public class Main {
     jettyConfiguration.setRedirectWebAppsOnHttpsConnector(true);
 
     JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
-    jettyBootstrap.addResourceStaticContent("/staticResource", "/staticContext");
-    jettyBootstrap.addWar("/tmp/myWar.war", "/myApp");
+    jettyBootstrap.addStaticResource("/staticResource", "/staticContext");
+    jettyBootstrap.addWarApp("/tmp/myWar.war", "/myApp");
     jettyBootstrap.startServer();
   }
 }
