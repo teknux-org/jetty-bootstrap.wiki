@@ -24,7 +24,7 @@ or on a specific Context Path :
 
 `jettyBootstrap.addWarAppFromClasspath("/myApp.war", "/myApp");`
 
-## Deploy Static Content ##
+## Deploy Static Resource ##
 
 ### From FileSystem ###
 
