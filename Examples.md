@@ -40,7 +40,7 @@ public class Main {
     jettyConfiguration.setRedirectWebAppsOnHttpsConnector(true);
 
     JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
-    jettyBootstrap.addStaticResource("/staticResource", "/staticContext");
+    jettyBootstrap.addStaticResourceFromClasspath("/staticResource", "/staticContext");
     jettyBootstrap.addWarApp("/tmp/myWar.war", "/myApp");
     jettyBootstrap.startServer();
   }
