@@ -1,6 +1,6 @@
 You can deploy applications in many ways.
 
-For application deployment from resource, see [[Maven Packaging|Maven Packaging]] page for more informations about the integration of resources.
+For application deployment from Classpath, see [[Maven Packaging|Maven Packaging]] page for more informations about the integration of resources.
 
 ## Deploy War ##
 
@@ -8,77 +8,77 @@ For application deployment from resource, see [[Maven Packaging|Maven Packaging]
 
 Deploy a War located on File System :
 
-`jettyBootstrap.addWar("/tmp/myApp.war");`
+`jettyBootstrap.addWarApp("/tmp/myApp.war");`
 
-or in a specific Context Path :
+or on a specific Context Path :
 
-`jettyBootstrap.addWar("/tmp/myApp.war", "/myApp");`
+`jettyBootstrap.addWarApp("/tmp/myApp.war", "/myApp");`
 
-### From Resource ###
+### From Classpath ###
 
-Deploy a War located on Resource :
+Deploy a War located on Classpath :
 
-`jettyBootstrap.addResourceWar("/myApp.war");`
+`jettyBootstrap.addWarAppFromClasspath("/myApp.war");`
 
-or in a specific Context Path :
+or on a specific Context Path :
 
-`jettyBootstrap.addResourceWar("/myApp.war", "/myApp");`
+`jettyBootstrap.addWarAppFromClasspath("/myApp.war", "/myApp");`
 
 ## Deploy Static Content ##
 
 ### From FileSystem ###
 
-Deploy a Static Content located on File System :
+Deploy a Static Resource located on File System :
 
-`jettyBootstrap.addStaticContent("/tmp/webapp");`
+`jettyBootstrap.addStaticResource("/tmp/webapp");`
 
-or in a specific Context Path :
+or on a specific Context Path :
 
-`jettyBootstrap.addStaticContent("/tmp/webapp", "/myApp");`
+`jettyBootstrap.addStaticResource("/tmp/webapp", "/myApp");`
 
-### From Resource ###
+### From Classpath ###
 
-Deploy a Static Content located on Resource :
+Deploy a Static Resource located on Classpath :
 
-`jettyBootstrap.addResourceStaticContent("/webapp");`
+`jettyBootstrap.addStaticResourceFromClasspath("/webapp");`
 
-or in a specific Context Path :
+or on a specific Context Path :
 
-`jettyBootstrap.addResourceStaticContent("/webapp", "/myApp");`
+`jettyBootstrap.addStaticResourceFromClasspath("/webapp", "/myApp");`
 
-## Deploy (Static Content + web.xml Descriptor) ##
+## Deploy Exploded War ##
 
 ### From FileSystem ###
 
 Deploy Application located on File System :
 
-`jettyBootstrap.add("/tmp/webapp", "webapp/WEB-INF/web.xml");`
+`jettyBootstrap.addExplodedWar("/tmp/webapp", "webapp/WEB-INF/web.xml");`
 
 "webapp/WEB-INF/web.xml" is the default location of web.xml Descriptor. You can just set descriptor parameter to null
 
-`jettyBootstrap.add("/tmp/webapp", null);`
+`jettyBootstrap.addExplodedWar("/tmp/webapp", null);`
 
-or in a specific Context Path :
+or on a specific Context Path :
 
-`jettyBootstrap.add("/tmp/webapp", null, "/myApp");`
+`jettyBootstrap.addExplodedWar("/tmp/webapp", null, "/myApp");`
 
-### From Resource ###
+### From Classpath ###
 
-Deploy Application located on Resource :
+Deploy Application located on Classpath :
 
-`jettyBootstrap.addResource("/webapp", null);`
+`jettyBootstrap.addExplodedWarFromClasspath("/webapp", null);`
 
-or in a specific Context Path :
+or on a specific Context Path :
 
-`jettyBootstrap.addResource("/webapp", null, "/myApp");`
+`jettyBootstrap.addExplodedWarFromClasspath("/webapp", null, "/myApp");`
 
 ## Deploy Self ##
 
-Deploy automatically resource "/webapp" with web.xml Descriptor "/webapp/WEB-INF/web.xml"
+Deploy automatically Classpath "/webapp" with web.xml Descriptor "/webapp/WEB-INF/web.xml"
 
 `jettyBootstrap.addSelf();`
 
-or in a specific Context Path :
+or on a specific Context Path :
 
 `jettyBootstrap.addSelf("/myApp");`
 
