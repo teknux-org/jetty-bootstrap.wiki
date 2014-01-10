@@ -52,25 +52,25 @@ or on a specific Context Path :
 
 Deploy Application located on File System :
 
-`jettyBootstrap.addExplodedWar("/tmp/webapp", "webapp/WEB-INF/web.xml");`
+`jettyBootstrap.addExplodedWarApp("/tmp/webapp", "webapp/WEB-INF/web.xml");`
 
 "webapp/WEB-INF/web.xml" is the default location of web.xml Descriptor. You can just set descriptor parameter to null
 
-`jettyBootstrap.addExplodedWar("/tmp/webapp", null);`
+`jettyBootstrap.addExplodedWarApp("/tmp/webapp", null);`
 
 or on a specific Context Path :
 
-`jettyBootstrap.addExplodedWar("/tmp/webapp", null, "/myApp");`
+`jettyBootstrap.addExplodedWarApp("/tmp/webapp", null, "/myApp");`
 
 ### From Classpath ###
 
 Deploy Application located on Classpath :
 
-`jettyBootstrap.addExplodedWarFromClasspath("/webapp", null);`
+`jettyBootstrap.addExplodedWarAppFromClasspath("/webapp", null);`
 
 or on a specific Context Path :
 
-`jettyBootstrap.addExplodedWarFromClasspath("/webapp", null, "/myApp");`
+`jettyBootstrap.addExplodedWarAppFromClasspath("/webapp", null, "/myApp");`
 
 ## Deploy Self ##
 
