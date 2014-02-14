@@ -124,3 +124,27 @@ You can copy a war file on your application by using copy-maven-plugin :
   ...
 </build>
 ```
+
+## Add logs
+
+```
+<build>
+  ...
+  <dependency>
+    <groupId>org.slf4j</groupId>
+    <artifactId>jul-to-slf4j</artifactId>
+    <version>1.7.5</version>
+  </dependency>
+  <dependency>
+    <groupId>ch.qos.logback</groupId>
+    <artifactId>logback-classic</artifactId>
+    <version>1.0.13</version>
+  </dependency>
+  <dependency>
+    <groupId>org.codehaus.janino</groupId>
+    <artifactId>janino</artifactId>
+    <version>2.6.1</version>
+  </dependency>
+  ...
+</build>
+```
