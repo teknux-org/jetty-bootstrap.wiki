@@ -5,7 +5,7 @@
   <dependency>
     <groupId>org.teknux</groupId>
     <artifactId>jetty-bootstrap</artifactId>
-    <version>1.0.0</version>
+    <version>${jetty-bootstrap.version}</version>
   </dependency>
 </dependencies>
 ```
@@ -125,26 +125,44 @@ You can copy a war file on your application by using copy-maven-plugin :
 </build>
 ```
 
-## Add logs
+## Add JSP Support [Since v1.0.1]
+
+In v1.0.0, JSP Support is already include in jetty-bootstrap artifact
 
 ```
 <build>
   ...
   <dependency>
-    <groupId>org.slf4j</groupId>
-    <artifactId>jul-to-slf4j</artifactId>
-    <version>1.7.5</version>
-  </dependency>
-  <dependency>
-    <groupId>ch.qos.logback</groupId>
-    <artifactId>logback-classic</artifactId>
-    <version>1.0.13</version>
-  </dependency>
-  <dependency>
-    <groupId>org.codehaus.janino</groupId>
-    <artifactId>janino</artifactId>
-    <version>2.6.1</version>
+    <groupId>org.teknux</groupId>
+    <artifactId>jetty-bootstrap-jsp</artifactId>
+    <version>${jetty-bootstrap.version}</version>
   </dependency>
   ...
 </build>
+```
+
+## Add Logs (Logback implementation) [Since v1.0.1]
+
+In v1.0.0, Logs Support (Logback implementation) is already include in jetty-bootstrap artifact
+
+```
+<build>
+  ...
+  <dependency>
+    <groupId>org.teknux</groupId>
+    <artifactId>jetty-bootstrap-logs</artifactId>
+    <version>${jetty-bootstrap.version}</version>
+  </dependency>
+  ...
+</build>
+```
+
+## Use Jetty Bootstrap Standalone Server [Since v1.0.1]
+
+```
+<dependency>
+  <groupId>org.teknux</groupId>
+  <artifactId>jetty-bootstrap-standalone</artifactId>
+  <version>${jetty-bootstrap.version}</version>
+</dependency>
 ```
