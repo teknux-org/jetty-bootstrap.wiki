@@ -59,9 +59,9 @@ You can use maven-shade-plugin :
 </build>
 ```
 
-## Add War on application
+## Add external War File in your Jar
 
-You can copy a war file on your application by using copy-maven-plugin :
+You can copy a war file in your application by using copy-maven-plugin :
 
 ```
 <build>
@@ -103,7 +103,7 @@ You can copy a war file on your application by using copy-maven-plugin :
 </build>
 ```
 
-## Add webapp on Jar
+## Add webapp resource directory (src/main/webapp) in your Jar
 
 ```
 <build>
