@@ -157,6 +157,20 @@ In v1.0.0, Logs Support (Logback implementation) is already include in jetty-boo
 </build>
 ```
 
+## Add Annotations support [Since v1.0.1]
+
+```
+<build>
+  ...
+  <dependency>
+    <groupId>org.teknux</groupId>
+    <artifactId>jetty-bootstrap-annotations</artifactId>
+    <version>${jetty-bootstrap.version}</version>
+  </dependency>
+  ...
+</build>
+```
+
 ## Use Jetty Bootstrap Standalone Server [Since v1.0.1]
 
 ```
