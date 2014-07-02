@@ -5,7 +5,7 @@
   <dependency>
     <groupId>org.teknux</groupId>
     <artifactId>jetty-bootstrap</artifactId>
-    <version>${jetty-bootstrap.version}</version>
+    <version>x.x.x</version>
   </dependency>
 </dependencies>
 ```
@@ -135,7 +135,7 @@ In v1.0.0, JSP Support is already include in jetty-bootstrap artifact
   <dependency>
     <groupId>org.teknux</groupId>
     <artifactId>jetty-bootstrap-jsp</artifactId>
-    <version>${jetty-bootstrap.version}</version>
+    <version>x.x.x</version>
   </dependency>
   ...
 </build>
@@ -151,7 +151,7 @@ In v1.0.0, Logs Support (Logback implementation) is already include in jetty-boo
   <dependency>
     <groupId>org.teknux</groupId>
     <artifactId>jetty-bootstrap-logs</artifactId>
-    <version>${jetty-bootstrap.version}</version>
+    <version>x.x.x</version>
   </dependency>
   ...
 </build>
@@ -165,7 +165,7 @@ In v1.0.0, Logs Support (Logback implementation) is already include in jetty-boo
   <dependency>
     <groupId>org.teknux</groupId>
     <artifactId>jetty-bootstrap-annotations</artifactId>
-    <version>${jetty-bootstrap.version}</version>
+    <version>x.x.x</version>
   </dependency>
   ...
 </build>
@@ -177,6 +177,6 @@ In v1.0.0, Logs Support (Logback implementation) is already include in jetty-boo
 <dependency>
   <groupId>org.teknux</groupId>
   <artifactId>jetty-bootstrap-standalone</artifactId>
-  <version>${jetty-bootstrap.version}</version>
+  <version>x.x.x</version>
 </dependency>
 ```
