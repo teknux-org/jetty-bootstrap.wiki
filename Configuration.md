@@ -53,11 +53,11 @@ JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
 | redirectWebAppsOnHttpsConnector | false                                | Redirect Web Applications on HTTPS Connector. When true, this will all requests made on HTTP to HTTPS.
 | sslKeyStorePassword             | null                                 | KeyStore Password used for SSL                                 |
 | sslKeyStorePath                 | Generated if necessary               | KeyStore file Path used for SSL                                 |
-| tempDirectory                   | JettyBootstrap.TEMP_DIRECTORY_JARDIR | Runtime Temporary Directory. Basically used to deploy applications (.temp directory at application root)
-| persistAppTempDirectories       | false               | When true, do not delete Temporary WebApp Directories at the application Startup
-| cleanTempDir                    | false               | Delete Runtime Temporary Directory at application Startup
-| parentLoaderPriority            | true                | Sets the Jetty classloading model for all webapps
-| throwIfStartupException         | true                | [Since v1.0.3] Set whether or not the server should stop when a web application startup fails
+| tempDirectory                   | JettyBootstrap.TEMP_DIRECTORY_JARDIR | Runtime Temporary Directory. Basically used to deploy applications (.temp directory at application root)  |
+| persistAppTempDirectories       | false               | When true, do not delete Temporary WebApp Directories at the application Startup  |
+| cleanTempDir                    | false               | Delete Runtime Temporary Directory at application Startup  |
+| parentLoaderPriority            | true                | Sets the Jetty classloading model for all webapps |
+| throwIfStartupException         | true                | [Since v1.0.3] Set whether or not the server should stop when a web application startup fails |
 ## Details
 
 ### autoJoinOnStart
