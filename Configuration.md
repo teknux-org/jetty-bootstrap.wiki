@@ -58,6 +58,7 @@ JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
 | cleanTempDir                    | false               | Delete Runtime Temporary Directory at application Startup  |
 | parentLoaderPriority            | true                | Sets the Jetty classloading model for all webapps |
 | throwIfStartupException         | true                | [Since v1.0.3] Set whether or not the server should stop when a web application startup fails |
+| maxInativeInterval              | -1                  | [Since v1.0.4] Max period of inactivity, after which the session is invalidated, in seconds |
 ## Details
 
 ### autoJoinOnStart
@@ -256,3 +257,13 @@ Set whether or not the server should stop when a web application startup fails
 `jettyConfiguration.setThrowIfStartupException(true);`
 
 `System.setProperty("throwIfStartupException", "true");`
+
+### maxInativeInterval
+
+Max period of inactivity, after which the session is invalidated, in seconds
+
+**e.g.**
+
+`jettyConfiguration.setMaxInactiveInterval(-1);`
+
+`System.setProperty("maxInativeInterval", "-1");`
