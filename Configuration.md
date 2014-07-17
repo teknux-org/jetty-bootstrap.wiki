@@ -258,7 +258,7 @@ Set whether or not the server should stop when a web application startup fails
 
 `System.setProperty("throwIfStartupException", "true");`
 
-### maxInativeInterval
+### maxInativeInterval [Since v1.0.4]
 
 Max period of inactivity, after which the session is invalidated, in seconds
 
