@@ -31,7 +31,9 @@ public class Main {
 ```
 public class Main {
   public static void main(String[] args) throws JettyBootstrapException {
-    new JettyBootstrap().addWarAppFromClasspath("/myApp.war").startServer();
+    JettyBootstrap jettyBootstrap = new JettyBootstrap();
+    jettyBootstrap.addWarAppFromClasspath("/myApp.war");
+    jettyBootstrap.startServer();
   }
 }
 ```
