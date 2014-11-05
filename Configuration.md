@@ -43,7 +43,7 @@ JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
 
 Blocks until the thread pool is stopped
 
-Default : true
+_Default_ : true
 
 **e.g.**
 
@@ -55,7 +55,7 @@ Default : true
 
 Set the maximum number of threads
 
-Default : 128
+_Default_ : 128
 
 **e.g.**
 
@@ -67,7 +67,7 @@ Default : 128
 
 Add Shutdown Hook to Runtime for stop server
 
-Default : true
+_Default_ : true
 
 **e.g.**
 
@@ -79,7 +79,7 @@ Default : true
 
 Shutdown Timeout
 
-Default : 5000
+_Default_ : 5000
 
 **e.g.**
 
@@ -91,7 +91,7 @@ Default : 5000
 
 Idle Timeout
 
-Default : 30000
+_Default_ : 30000
 
 **e.g.**
 
@@ -103,7 +103,7 @@ Default : 30000
 
 Listen Host
 
-Default : "0.0.0.0"
+_Default_ : "0.0.0.0"
 
 **e.g.**
 
@@ -115,7 +115,7 @@ Default : "0.0.0.0"
 
 Http Port
 
-Default : 8080
+_Default_ : 8080
 
 **e.g.**
 
@@ -127,7 +127,7 @@ Default : 8080
 
 Https Port
 
-Default : 8443
+_Default_ : 8443
 
 **e.g.**
 
@@ -144,7 +144,7 @@ Connectors
 * JettyConnector.HTTP : Connector on Property port
 * JettyConnector.HTTPS : SSL connector on Property sslPort
 
-Default : JettyConnector.HTTP
+_Default_ : JettyConnector.HTTP
 
 **e.g.**
 
@@ -166,7 +166,7 @@ Redirect WebApps on HTTPS Connector
 
 To use this option, you need to set HTTP and HTTPS Connectors
 
-Default : false
+_Default_ : false
 
 **e.g.**
 
@@ -178,7 +178,7 @@ Default : false
 
 KeyStore Password for SSL
 
-Default : "jettybootstrap"
+_Default_ : "jettybootstrap"
 
 **e.g.**
 
@@ -208,7 +208,7 @@ Runtime Temporary Directory
 * JettyBootstrap.TEMP_DIRECTORY_SYSTEM : Temp Directory will be create in System Temp Directory
 * Free Value
 
-Default : JettyBootstrap.TEMP_DIRECTORY_JARDIR
+_Default_ : JettyBootstrap.TEMP_DIRECTORY_JARDIR
 
 **e.g.**
 
@@ -224,7 +224,7 @@ Default : JettyBootstrap.TEMP_DIRECTORY_JARDIR
 
 Don't delete Temporary WebApp Directories on Start
 
-Default : false
+_Default_ : false
 
 **e.g.**
 
@@ -236,7 +236,7 @@ Default : false
 
 Delete Runtime Temporary Directory on Start
 
-Default : false
+_Default_ : false
 
 **e.g.**
 
@@ -248,7 +248,7 @@ Default : false
 
 Sets the classloading model for all webapps
 
-Default : true
+_Default_ : true
 
 **e.g.**
 
@@ -260,7 +260,7 @@ Default : true
 
 Set whether or not the server should stop when a web application startup fails
 
-Default : true
+_Default_ : true
 
 **e.g.**
 
@@ -272,7 +272,7 @@ Default : true
 
 Max period of inactivity, after which the session is invalidated, in seconds
 
-Default : -1
+_Default_ : -1
 
 **e.g.**
 
