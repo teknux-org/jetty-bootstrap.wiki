@@ -174,6 +174,22 @@ _Default_ : false
 
 `System.setProperty("redirectWebAppsOnHttpsConnector", "false");`
 
+### sslKeyStorePath
+
+KeyStore Path for SSL
+
+If connector HTTPS is setted and this property is null, a new keystore is automatically generated
+
+[Since v1.0.5]
+If path is specified and if keystore doesn't exists, create it.
+
+_Default_ : null (tempDirectory/default.keystore)
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystorePath("/tmp/myApp.keystore");`
+
+`System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");`
 ### sslKeyStorePassword
 
 KeyStore Password for SSL
@@ -185,18 +201,6 @@ _Default_ : "jettybootstrap"
 `jettyConfiguration.setSslKeystorePassword("myPassword");`
 
 `System.setProperty("sslKeystorePassword", "myPassword");`
-
-### sslKeyStorePath
-
-KeyStore Path for SSL
-
-If connector HTTPS is setted and this property is null, a new keystore is automatically generated
-
-**e.g.**
-
-`jettyConfiguration.setSslKeystorePath("/tmp/myApp.keystore");`
-
-`System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");`
 
 ### tempDirectory
 
