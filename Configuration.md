@@ -39,31 +39,11 @@ JettyBootstrap jettyBootstrap = new JettyBootstrap(jettyConfiguration);
 
 ## Properties
 
-| Property                        | Default                              | Description                    |
-| ------------------------------- | ------------------------------------ | ------------------------------ |
-| autoJoinOnStart                 | true                                 | Blocks until the thread pool is stopped |
-| maxThreads                      | 128                                  | Set the maximum number of threads Jetty is allowed to use |
-| stopAtShutdown                  | true                                 | Gracefully stops Jetty when the main application stops. This is done via a registered shutdown hook. (Support CTRL+C) |
-| stopTimeout                     | 5000                                 | Jetty Shutdown Timeout                             |
-| idleTimeout                     | 30000                                | Jetty Idle Timeout                             |
-| host                            | "0.0.0.0"                            | Host Jetty listens on                                |
-| port                            | 8080                                 | Jetty Http Port                                |
-| sslPort                         | 8443                                 | Jetty Https Port                                |
-| jettyConnectors                 | JettyConnector.HTTP                  | Jetty Connectors                          |
-| redirectWebAppsOnHttpsConnector | false                                | Redirect Web Applications on HTTPS Connector. When true, this will all requests made on HTTP to HTTPS.
-| sslKeyStorePassword             | null                                 | KeyStore Password used for SSL                                 |
-| sslKeyStorePath                 | Generated if necessary               | KeyStore file Path used for SSL                                 |
-| tempDirectory                   | JettyBootstrap.TEMP_DIRECTORY_JARDIR | Runtime Temporary Directory. Basically used to deploy applications (.temp directory at application root)  |
-| persistAppTempDirectories       | false                                | When true, do not delete Temporary WebApp Directories at the application Startup  |
-| cleanTempDir                    | false                                | Delete Runtime Temporary Directory at application Startup  |
-| parentLoaderPriority            | true                                 | Sets the Jetty classloading model for all webapps |
-| throwIfStartupException         | true                                 | [Since v1.0.3] Set whether or not the server should stop when a web application startup fails |
-| maxInactiveInterval             | -1                                   | [Since v1.0.4] Max period of inactivity, after which the session is invalidated, in seconds |
-## Details
-
 ### autoJoinOnStart
 
 Blocks until the thread pool is stopped
+
+Default : true
 
 **e.g.**
 
@@ -75,6 +55,8 @@ Blocks until the thread pool is stopped
 
 Set the maximum number of threads
 
+Default : 128
+
 **e.g.**
 
 `jettyConfiguration.setMaxThreads(128);`
@@ -84,6 +66,8 @@ Set the maximum number of threads
 ### stopAtShutdown
 
 Add Shutdown Hook to Runtime for stop server
+
+Default : true
 
 **e.g.**
 
@@ -95,6 +79,8 @@ Add Shutdown Hook to Runtime for stop server
 
 Shutdown Timeout
 
+Default : 5000
+
 **e.g.**
 
 `jettyConfiguration.setStopTimeout(5000);`
@@ -104,6 +90,8 @@ Shutdown Timeout
 ### idleTimeout
 
 Idle Timeout
+
+Default : 30000
 
 **e.g.**
 
@@ -115,6 +103,8 @@ Idle Timeout
 
 Listen Host
 
+Default : "0.0.0.0"
+
 **e.g.**
 
 `jettyConfiguration.setHost("0.0.0.0");`
@@ -125,6 +115,8 @@ Listen Host
 
 Http Port
 
+Default : 8080
+
 **e.g.**
 
 `jettyConfiguration.setPort(8080);`
@@ -134,6 +126,8 @@ Http Port
 ### sslPort
 
 Https Port
+
+Default : 8443
 
 **e.g.**
 
@@ -149,6 +143,8 @@ Connectors
 
 * JettyConnector.HTTP : Connector on Property port
 * JettyConnector.HTTPS : SSL connector on Property sslPort
+
+Default : JettyConnector.HTTP
 
 **e.g.**
 
@@ -170,6 +166,8 @@ Redirect WebApps on HTTPS Connector
 
 To use this option, you need to set HTTP and HTTPS Connectors
 
+Default : false
+
 **e.g.**
 
 `jettyConfiguration.setRedirectWebAppsOnHttpsConnector(false);`
@@ -179,6 +177,8 @@ To use this option, you need to set HTTP and HTTPS Connectors
 ### sslKeyStorePassword
 
 KeyStore Password for SSL
+
+Default : "jettybootstrap"
 
 **e.g.**
 
@@ -208,6 +208,8 @@ Runtime Temporary Directory
 * JettyBootstrap.TEMP_DIRECTORY_SYSTEM : Temp Directory will be create in System Temp Directory
 * Free Value
 
+Default : JettyBootstrap.TEMP_DIRECTORY_JARDIR
+
 **e.g.**
 
 `jettyConfiguration.setTempDirectory("/tmp/myAppTemp");`
@@ -222,6 +224,8 @@ Runtime Temporary Directory
 
 Don't delete Temporary WebApp Directories on Start
 
+Default : false
+
 **e.g.**
 
 `jettyConfiguration.setPersistAppTempDirectories(false);`
@@ -231,6 +235,8 @@ Don't delete Temporary WebApp Directories on Start
 ### cleanTempDir
 
 Delete Runtime Temporary Directory on Start
+
+Default : false
 
 **e.g.**
 
@@ -242,6 +248,8 @@ Delete Runtime Temporary Directory on Start
 
 Sets the classloading model for all webapps
 
+Default : true
+
 **e.g.**
 
 `jettyConfiguration.setParentLoaderPriority(true);`
@@ -252,6 +260,8 @@ Sets the classloading model for all webapps
 
 Set whether or not the server should stop when a web application startup fails
 
+Default : true
+
 **e.g.**
 
 `jettyConfiguration.setThrowIfStartupException(true);`
@@ -261,6 +271,8 @@ Set whether or not the server should stop when a web application startup fails
 ### maxInactiveInterval [Since v1.0.4]
 
 Max period of inactivity, after which the session is invalidated, in seconds
+
+Default : -1
 
 **e.g.**
 
