@@ -181,7 +181,8 @@ KeyStore Path for SSL
 If connector HTTPS is setted and this property is null, a new keystore is automatically generated
 
 [Since v1.0.5]
-If path is specified and if keystore doesn't exists, create it.
+
+If path is specified but not exists, create it anyway.
 
 _Default_ : null (tempDirectory/default.keystore)
 
