@@ -180,3 +180,17 @@ In v1.0.0, Logs Support (Logback implementation) is already include in jetty-boo
   <version>x.x.x</version>
 </dependency>
 ```
+
+## Add WebSocket support [Since v1.0.5]
+
+```
+<build>
+  ...
+  <dependency>
+    <groupId>org.teknux</groupId>
+    <artifactId>jetty-bootstrap-websocket</artifactId>
+    <version>x.x.x</version>
+  </dependency>
+  ...
+</build>
+```
