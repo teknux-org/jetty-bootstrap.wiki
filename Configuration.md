@@ -191,6 +191,31 @@ _Default_ : null (tempDirectory/default.keystore)
 `jettyConfiguration.setSslKeystorePath("/tmp/myApp.keystore");`
 
 `System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");`
+
+### sslKeyStoreDomainName
+
+Keystore domain name for SSL
+
+_Default_ : "unknown"
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystoreDomainName("domain");`
+
+`System.setProperty("sslKeystoreDomainName", "domain");`
+
+### sslKeyStoreAlias
+
+Keystore alias for SSL
+
+_Default_ : "alias"
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystoreAlias("alias");`
+
+`System.setProperty("sslKeystoreAlias", "alias");`
+
 ### sslKeyStorePassword
 
 KeyStore Password for SSL
@@ -202,6 +227,78 @@ _Default_ : "jettybootstrap"
 `jettyConfiguration.setSslKeystorePassword("myPassword");`
 
 `System.setProperty("sslKeystorePassword", "myPassword");`
+
+### sslKeyStoreAlgorithm
+
+Keystore algorithm for SSL
+
+_Default_ : JettyKeystore.ALGORITHM_RSA
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystoreAlgorithm(JettyKeystore.ALGORITHM_RSA);`
+
+`System.setProperty("sslKeystoreAlgorithm", "RSA");`
+
+### sslKeyStoreSignatureAlgorithm
+
+Keystore signature algorithm for SSL
+
+_Default_ : JettyKeystore.SIGNATURE_ALGORITHM_SHA256WITHRSA
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystoreSignatureAlgorithm(JettyKeystore.SIGNATURE_ALGORITHM_SHA256WITHRSA);`
+
+`System.setProperty("sslKeystoreSignatureAlgorithm", "SHA256WithRSAEncryption");`
+
+### sslKeyStoreRdnOuValue
+
+Keystore RDN OU Value for SSL
+
+_Default_ : "None"
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystoreRdnOuValue("rndouvalue");`
+
+`System.setProperty("sslKeystoreRdnOuValue", "rndouvalue");`
+
+### sslKeyStoreRdnOValue
+
+Keystore RDN O Value for SSL
+
+_Default_ : "None"
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystoreRdnOValue("rndovalue");`
+
+`System.setProperty("sslKeystoreRdnOValue", "rndovalue");`
+
+### dateNotBeforeNumberOfDays
+
+Keystore number of days before validity for SSL
+
+_Default_ : 30
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystoreDateNotBeforeNumberOfDays(30);`
+
+`System.setProperty("sslKeystoreDateNotBeforeNumberOfDays", "30");`
+
+### dateNotAfterNumberOfDays
+
+Keystore number of days after validity for SSL
+
+_Default_ : 365
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystoreDateNotAfterNumberOfDays(365);`
+
+`System.setProperty("sslKeystoreDateNotAfterNumberOfDays", "365");`
 
 ### tempDirectory
 
