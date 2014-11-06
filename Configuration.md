@@ -174,7 +174,7 @@ _Default_ : false
 
 `System.setProperty("redirectWebAppsOnHttpsConnector", "false");`
 
-### sslPrivateKeyPath
+### sslPrivateKeyPath [Since v1.0.5]
 
 SSL private key path, used for HTTPS support.
 
@@ -186,7 +186,7 @@ _Default_ : null
 
 `System.setProperty("sslPrivateKeyPath", "/tmp/myApp.key");`
 
-### sslCertificatePath
+### sslCertificatePath [Since v1.0.5]
 
 SSL certificate path, used for HTTPS support.
 
@@ -216,7 +216,7 @@ _Default_ : null (tempDirectory/default.keystore)
 
 `System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");`
 
-### sslKeyStoreDomainName
+### sslKeyStoreDomainName [Since v1.0.5]
 
 Keystore domain name for SSL
 
@@ -228,7 +228,7 @@ _Default_ : "unknown"
 
 `System.setProperty("sslKeystoreDomainName", "domain");`
 
-### sslKeyStoreAlias
+### sslKeyStoreAlias [Since v1.0.5]
 
 Keystore alias for SSL
 
@@ -252,7 +252,7 @@ _Default_ : "jettybootstrap"
 
 `System.setProperty("sslKeystorePassword", "myPassword");`
 
-### sslKeyStoreAlgorithm
+### sslKeyStoreAlgorithm [Since v1.0.5]
 
 Keystore algorithm for SSL
 
@@ -276,7 +276,7 @@ _Default_ : JettyKeystore.SIGNATURE_ALGORITHM_SHA256WITHRSA
 
 `System.setProperty("sslKeystoreSignatureAlgorithm", "SHA256WithRSAEncryption");`
 
-### sslKeyStoreRdnOuValue
+### sslKeyStoreRdnOuValue [Since v1.0.5]
 
 Keystore RDN OU Value for SSL
 
@@ -288,7 +288,7 @@ _Default_ : "None"
 
 `System.setProperty("sslKeystoreRdnOuValue", "rndouvalue");`
 
-### sslKeyStoreRdnOValue
+### sslKeyStoreRdnOValue [Since v1.0.5]
 
 Keystore RDN O Value for SSL
 
@@ -300,7 +300,7 @@ _Default_ : "None"
 
 `System.setProperty("sslKeystoreRdnOValue", "rndovalue");`
 
-### dateNotBeforeNumberOfDays
+### dateNotBeforeNumberOfDays [Since v1.0.5]
 
 Keystore number of days before validity for SSL
 
@@ -312,7 +312,7 @@ _Default_ : 30
 
 `System.setProperty("sslKeystoreDateNotBeforeNumberOfDays", "30");`
 
-### dateNotAfterNumberOfDays
+### dateNotAfterNumberOfDays [Since v1.0.5]
 
 Keystore number of days after validity for SSL
 
