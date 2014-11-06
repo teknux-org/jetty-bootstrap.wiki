@@ -196,7 +196,7 @@ _Default_ : null
 
 `jettyConfiguration.setSslCertificatePath("/tmp/myApp.crt");`
 
-`System.setProperty("sslCertificate", "/tmp/myApp.crt");`
+`System.setProperty("sslCertificatePath", "/tmp/myApp.crt");`
 
 ### sslKeyStorePath
 
