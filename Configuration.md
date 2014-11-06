@@ -174,6 +174,30 @@ _Default_ : false
 
 `System.setProperty("redirectWebAppsOnHttpsConnector", "false");`
 
+### sslPrivateKeyPath
+
+SSL private key path, used for HTTPS support.
+
+_Default_ : null
+
+**e.g.**
+
+`jettyConfiguration.setSslPrivateKeyPath("/tmp/myApp.key");`
+
+`System.setProperty("sslPrivateKeyPath", "/tmp/myApp.key");`
+
+### sslCertificatePath
+
+SSL certificate path, used for HTTPS support.
+
+_Default_ : null
+
+**e.g.**
+
+`jettyConfiguration.setSslCertificatePath("/tmp/myApp.crt");`
+
+`System.setProperty("sslCertificate", "/tmp/myApp.crt");`
+
 ### sslKeyStorePath
 
 KeyStore Path for SSL
