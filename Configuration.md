@@ -198,6 +198,18 @@ _Default_ : null
 
 `System.setProperty("sslCertificatePath", "/tmp/myApp.crt");`
 
+### sslKeyStore
+
+KeyStore for SSL
+
+[Since v1.0.6]
+
+_Default_ : null
+
+**e.g.**
+
+`jettyConfiguration.setSslKeystore(keystore);`
+
 ### sslKeyStorePath
 
 KeyStore Path for SSL
