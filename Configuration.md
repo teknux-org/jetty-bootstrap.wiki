@@ -208,7 +208,7 @@ _Default_ : null
 
 **e.g.**
 
-`jettyConfiguration.setSslKeystore(keystore);`
+`jettyConfiguration.setSslKeyStore(keystore);`
 
 ### sslKeyStorePath
 
@@ -224,7 +224,7 @@ _Default_ : null (tempDirectory/default.keystore)
 
 **e.g.**
 
-`jettyConfiguration.setSslKeystorePath("/tmp/myApp.keystore");`
+`jettyConfiguration.setSslKeyStorePath("/tmp/myApp.keystore");`
 
 `System.setProperty("sslKeystorePath", "/tmp/myApp.keystore");`
 
