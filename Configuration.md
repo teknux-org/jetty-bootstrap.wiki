@@ -174,6 +174,18 @@ _Default_ : false
 
 `System.setProperty("redirectWebAppsOnHttpsConnector", "false");`
 
+### sslPrivateKeyFormat [Since v1.0.7]
+
+SSL private key format, used for HTTPS support.
+
+_Default_ : JettySslFileFormat.PKCS8
+
+**e.g.**
+
+`jettyConfiguration.setSslPrivateKeyFormat(JettySslFileFormat.PKCS8);`
+
+`System.setProperty("sslPrivateKeyFormat", "pkcs8");`
+
 ### sslPrivateKeyPath [Since v1.0.5]
 
 SSL private key path, used for HTTPS support.
@@ -185,6 +197,18 @@ _Default_ : null
 `jettyConfiguration.setSslPrivateKeyPath("/tmp/myApp.key");`
 
 `System.setProperty("sslPrivateKeyPath", "/tmp/myApp.key");`
+
+### sslCertificateFormat [Since v1.0.7]
+
+SSL certificate format, used for HTTPS support.
+
+_Default_ : JettySslFileFormat.PKCS8
+
+**e.g.**
+
+`jettyConfiguration.setSslCertificateFormat(JettySslFileFormat.PKCS8);`
+
+`System.setProperty("sslCertificateFormat", "pkcs8");`
 
 ### sslCertificatePath [Since v1.0.5]
 
