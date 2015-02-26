@@ -198,6 +198,18 @@ _Default_ : null
 
 `System.setProperty("sslPrivateKeyPath", "/tmp/myApp.key");`
 
+### sslPrivateKeyPassword [Since v1.0.7]
+
+SSL private key password, used for HTTPS support.
+
+_Default_ : null
+
+**e.g.**
+
+`jettyConfiguration.setSslPrivateKeyPassword("mypassword");`
+
+`System.setProperty("sslPrivateKeyPassword", "mypassword");`
+
 ### sslCertificateFormat [Since v1.0.7]
 
 SSL certificate format, used for HTTPS support.
@@ -221,6 +233,18 @@ _Default_ : null
 `jettyConfiguration.setSslCertificatePath("/tmp/myApp.crt");`
 
 `System.setProperty("sslCertificatePath", "/tmp/myApp.crt");`
+
+### sslCertificatePassword [Since v1.0.7]
+
+SSL certificate password, used for HTTPS support.
+
+_Default_ : null
+
+**e.g.**
+
+`jettyConfiguration.setSslCertificatePassword("mypassword");`
+
+`System.setProperty("sslCertificatePassword", "mypassword");`
 
 ### sslKeyStore
 
