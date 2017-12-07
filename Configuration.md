@@ -99,7 +99,7 @@ _Default_ : 30000
 
 `System.setProperty("idleTimeout", "30000");`
 
-### blockingTimeout
+### blockingTimeout [Since v1.0.13]
 
 Blocking Timeout
 
