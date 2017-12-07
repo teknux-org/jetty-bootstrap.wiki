@@ -99,6 +99,18 @@ _Default_ : 30000
 
 `System.setProperty("idleTimeout", "30000");`
 
+### blockingTimeout
+
+Blocking Timeout
+
+_Default_ : -1
+
+**e.g.**
+
+`jettyConfiguration.setBlockingTimeout(-1);`
+
+`System.setProperty("blockingTimeout", "-1");`
+
 ### host
 
 Listen Host
