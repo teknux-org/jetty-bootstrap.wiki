@@ -194,3 +194,17 @@ In v1.0.0, Logs Support (Logback implementation) is already include in jetty-boo
   ...
 </build>
 ```
+
+## Add Servlets support [Since v1.0.12]
+
+```
+<build>
+  ...
+  <dependency>
+    <groupId>org.teknux</groupId>
+    <artifactId>jetty-bootstrap-servlets</artifactId>
+    <version>x.x.x</version>
+  </dependency>
+  ...
+</build>
+```
